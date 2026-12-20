@@ -42,9 +42,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
-    "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
-    "lastModified": 1797038586,
+    "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+    "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+    "lastModified": 1797701612,
     "public": true
   },
   "musnix": {
@@ -60,9 +60,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-index-database",
-    "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
-    "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
-    "lastModified": 1796554698,
+    "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
+    "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
+    "lastModified": 1797180189,
     "public": true
   },
   "nix-secrets": {
@@ -78,17 +78,17 @@
     "type": "github",
     "owner": "4evy",
     "repo": "nixcord",
-    "rev": "262ba2d685ac73de87e83977a3e3af3095c9a6cf",
-    "narHash": "sha256-jG3PoYyPjYgLNiqG5U9UqMKnpd97aaarb5fgnW/smPM=",
-    "lastModified": 1797095529,
+    "rev": "67f9e909b0574ef41b3b3ab304ccf9038b61026b",
+    "narHash": "sha256-ej+jd9kkX1BzVQhVlkWo+4CQey5M8rGAeWkGyGirzto=",
+    "lastModified": 1797730200,
     "public": true
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.2320.ff8c1669a92f/nixexprs.tar.zst?lastModified=1797089183&rev=ff8c1669a92f2e940794464130164ea73ed8c9a6",
-    "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
-    "narHash": "sha256-xnDxh/L4PLj+cYEfC4Otfi7O0VabGMHUmFxlcRqAgJc=",
-    "lastModified": 1797089183
+    "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3048.458eea23fac6/nixexprs.tar.zst?lastModified=1797630458&rev=458eea23fac6699754aa45b16e705cbb3ce75ef3",
+    "rev": "458eea23fac6699754aa45b16e705cbb3ce75ef3",
+    "narHash": "sha256-hSKba3hKkThqPkcU8NjWLz/BxlXognHXKNKefnv8OeE=",
+    "lastModified": 1797630458
   },
   "septabee": {
     "type": "github",
@@ -112,9 +112,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "fa23d4aa76b2badbc2b241078415016888a576af",
-    "narHash": "sha256-SK2fx2oCU06hOWdTg7Ca9B/gmzIpXP3abBf7lgC4v+c=",
-    "lastModified": 1797052918,
+    "rev": "f4df68259f265513ade93948c1e44b99947a1b13",
+    "narHash": "sha256-al4wL+1zoTAuaikOXM4fCxU01U4uaFD/6Rdy9Lca+tk=",
+    "lastModified": 1797694948,
     "public": true
   }
 }
