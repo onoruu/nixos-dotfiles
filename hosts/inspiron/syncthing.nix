@@ -9,7 +9,7 @@
     settings = {
       folders = {
         obsidian = {
-          devices = ["pixel-8-pro" "nitro5"];
+          devices = ["pixel-8-pro" "nitro5" "m1-mbp"];
           id = "lmski-53ald";
           name = "inspiron";
           enable = true;
@@ -17,7 +17,7 @@
           type = "sendreceive";
         };
         music = {
-          devices = ["pixel-8-pro" "nitro5"];
+          devices = ["pixel-8-pro" "nitro5" "m1-mbp"];
           id = "gds2p-nvu34";
           name = "inspiron";
           enable = true;
@@ -25,7 +25,7 @@
           type = "sendreceive";
         };
         wallpapers = {
-          devices = ["nitro5"];
+          devices = ["nitro5" "m1-mbp"];
           id = "a27nj-kwhuv";
           name = "inspiron";
           enable = true;
@@ -33,7 +33,7 @@
           type = "sendreceive";
         };
         books = {
-          devices = ["pixel-8-pro" "nitro5"];
+          devices = ["pixel-8-pro" "nitro5" "m1-mbp"];
           id = "bvvjd-y9sdg";
           name = "inspiron";
           enable = true;
@@ -49,6 +49,9 @@
 
         "pixel-8-pro" = {
           id = "QVJASTB-JBK7QRK-W2ZRNKP-6G66XQM-7JVRJ5B-OHN57XC-IEM3VWM-QNHR6AV";
+        };
+        "m1-mbp" = {
+          id = "4WDTVDJ-74UI6JX-44OJHUU-XW5BVON-CWIXD5U-2K7ID4A-JECR7J2-SQ47QAR";
         };
       };
     };
