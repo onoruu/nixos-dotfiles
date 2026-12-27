@@ -205,18 +205,27 @@
     enable = true;
     xdgOpenUsePortal = true;
     extraPortals = [
-      pkgs.xdg-desktop-portal-hyprland
+      pkgs.xdg-desktop-portal-gnome
       pkgs.xdg-desktop-portal-gtk
     ];
-    config.common = {
-      default = "hyprland;gtk";
-    };
+    config.niri.default = ["gnome" "gtk"];
+    #config.common = {
+    #  default = "hyprland;gtk";
+    #};
   };
 
   services.tailscale = {
     enable = true;
     openFirewall = true;
     authKeyFile = "/run/nix-secrets/secrets/tailscale";
+  };
+
+  services.sunshine = {
+    enable = true;
+    openFirewall = true;
+    autoStart = true;
+    capSysAdmin = false;
+    settings.capture = "portal";
   };
 
   systemd.network.wait-online.enable = false;
