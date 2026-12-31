@@ -15,14 +15,15 @@
           path = "~/Documents/obsidian";
           type = "sendreceive";
         };
-        music = {
-          devices = ["pixel-8-pro" "inspiron" "m1-mbp"];
-          id = "gds2p-nvu34";
-          name = "nitro5";
-          enable = true;
-          path = "~/Music";
-          type = "sendreceive";
-        };
+        # unsharing cuz i need space
+        #music = {
+        #  devices = ["pixel-8-pro" "inspiron" "m1-mbp"];
+        #  id = "gds2p-nvu34";
+        #  name = "nitro5";
+        #  enable = true;
+        #  path = "~/Music";
+        #  type = "sendreceive";
+        #};
         wallpapers = {
           devices = ["inspiron" "m1-mbp"];
           id = "a27nj-kwhuv";
